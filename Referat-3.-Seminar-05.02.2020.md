@@ -2,5 +2,7 @@
 
 Jobba rundt i git og gjort oss kjende med utleverte innføringar av libgdx og Tiled. 
 
-Vi jobba med en plan for 
+Jobba oss ferdige med første oblig.
+
+Lagt plan for kva vi skal jobbe med vidare fram til neste møte.
 
