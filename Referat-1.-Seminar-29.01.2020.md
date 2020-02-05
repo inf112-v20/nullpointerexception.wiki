@@ -12,6 +12,7 @@ Gjort fizzybuzz som ei gruppe.
 Dette Seminaret har vi lagt en plan for vidare jobbing i lag og delt gruppa inn i forskjellige roller vi skal ha hovudansvar for. 
 
 Roller:
+
 · Teamleder: Vegard
 
 · Debugger: Lasse
