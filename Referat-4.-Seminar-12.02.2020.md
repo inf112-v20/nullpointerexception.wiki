@@ -14,6 +14,6 @@ Vegard(Hadde eksamen, møtte opp i andre time).
 **Diskutert**: 
 
 Korleis skal vi implementere veggar?
-
+Diskutert feedback frå første oblig
 
 Arbeida med:
