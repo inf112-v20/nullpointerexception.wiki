@@ -11,6 +11,7 @@ Lasse
 Vegard(Hadde eksamen, møtte opp i andre time).
 
 
+
 Diskutert: 
 
 Korleis skal vi implementere veggar?
