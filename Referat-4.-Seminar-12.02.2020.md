@@ -1,6 +1,6 @@
-4. Referat
+**4. Referat**
 
-Oppmøte:
+**Oppmøte**:
 
 Michal
 
@@ -11,8 +11,7 @@ Lasse
 Vegard(Hadde eksamen, møtte opp i andre time).
 
 
-
-Diskutert: 
+**Diskutert**: 
 
 Korleis skal vi implementere veggar?
 
