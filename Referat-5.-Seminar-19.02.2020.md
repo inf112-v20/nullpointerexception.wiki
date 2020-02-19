@@ -16,6 +16,8 @@ Henriette
 
 Diskutert diverse angåande obligatorisk oppgåve 2.
 
+Lagt til en del kort til project sin TODO.
+
 **Jobba med:**
 
 Fiksa bugs.
