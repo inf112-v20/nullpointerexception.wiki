@@ -14,12 +14,18 @@ Henriette
 
 **Diskutert:**
 
-
+Kva som skal inn i Oblig 2.
 
 **Jobba med:**
 
-Fiksa bugs.
+Bugfixing
+
+Skriving oblig 2.
+
+Code of Conduct.
 
 **Plan vidare:**
 
-Legge til testar til diverse, primært Board og Game.
+Skriving av Oblig 2
+
+Skriving 
