@@ -16,9 +16,11 @@ Henriette
 
 Kva som skal inn i Oblig 2.
 
+Korleis vi skal få til diverse testar.
+
 **Jobba med:**
 
-Bugfixing
+Bugfixing.
 
 Skriving oblig 2.
 
@@ -26,6 +28,5 @@ Code of Conduct.
 
 **Plan vidare:**
 
-Skriving av Oblig 2
+Skriving av Oblig 2.
 
-Skriving 
