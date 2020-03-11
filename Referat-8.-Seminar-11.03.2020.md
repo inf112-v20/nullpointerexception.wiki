@@ -5,7 +5,6 @@
 Michal
 
 Nikolai
-
 Lasse
 
 Vegard
