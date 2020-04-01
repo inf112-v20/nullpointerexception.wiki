@@ -18,13 +18,13 @@ Implementasjon av AI
 
 Delegering av arbeid.
 
-Strategi til neste oblig.
-
 **Jobba med:**
 
 Diverse codacy fiksing.
 
 Nye spillere.
+
+
 
 **Plan vidare:**
 
