@@ -30,7 +30,7 @@ Nye spillere.
 
 GUI
 
-
+Implementering av LAN
 
 Nye players/skubbing av spelarar.
 
