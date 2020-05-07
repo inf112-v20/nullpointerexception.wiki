@@ -1,6 +1,6 @@
-#12. Referat#
+# 12. Referat #
 
-##Oppmøte:##
+## Oppmøte: ##
 
 Michal
 
@@ -12,7 +12,7 @@ Vegard
 
 Henriette
 
-##Diskutert:##
+## Diskutert: ##
 
 Implementasjon av AI
 
@@ -20,7 +20,7 @@ Delegering av arbeid.
 
 Kva vi har jobba med i påska.
 
-##Jobba med:##
+## Jobba med: ##
 
 Diverse codacy fiksing.
 
@@ -28,7 +28,7 @@ Nye spillere.
 
 User Interface.
 
-##Plan vidare:##
+## Plan vidare: ##
 
 User interface
 
