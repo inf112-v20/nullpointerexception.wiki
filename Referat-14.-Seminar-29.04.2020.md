@@ -30,8 +30,6 @@ User interface ferdigstilling
 
 Lasere mellom spillere
 
-Presentasjon
-
 ## Plan vidare: ##
 
 Få gjort Ferdig Presentasjon
