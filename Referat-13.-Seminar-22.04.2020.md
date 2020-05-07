@@ -1,6 +1,6 @@
-###13. Referat
+# 13. Referat #
 
-####Oppmøte:
+## Oppmøte: ##
 
 Michal
 
@@ -12,7 +12,7 @@ Vegard
 
 Henriette
 
-####Diskutert:
+## Diskutert: ##
 
 Implementasjon av AI
 
@@ -20,7 +20,7 @@ Delegering av arbeid.
 
 Legge ved User interface
 
-####Jobba med:
+## Jobba med: ##
 
 Bugfiksing
 
@@ -28,7 +28,7 @@ Legge til user interface
 
 Lasere
 
-####Plan vidare:
+## Plan vidare: ##
 
 Implementering av LAN
 
