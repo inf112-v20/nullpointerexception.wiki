@@ -1,6 +1,6 @@
-**10. Referat**
+# 10. Referat #
 
-**Oppmøte:**
+## Oppmøte: ##
 
 Michal
 
@@ -12,13 +12,13 @@ Vegard
 
 Henriette
 
-**Diskutert:**
+## Diskutert: ##
 
 Implementasjon av AI
 
 Delegering av arbeid.
 
-**Jobba med:**
+## Jobba med: ##
 
 Diverse codacy fiksing.
 
@@ -26,7 +26,7 @@ Nye spillere.
 
 
 
-**Plan vidare:**
+## Plan vidare: ##
 
 GUI
 
