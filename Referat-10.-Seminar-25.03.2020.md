@@ -1,6 +1,6 @@
-**10. Referat**
+# 10. Referat #
 
-**Oppmøte:**
+## Oppmøte: ##
 
 Michal
 
@@ -12,7 +12,7 @@ Vegard
 
 Henriette
 
-**Diskutert:**
+## Diskutert: ##
 
 Obligatorisk oppgåve 3.
 
@@ -20,7 +20,7 @@ Fordeling av commits.
 
 Nye players/skubbing av andre spelarar
 
-**Jobba med:**
+## Jobba med: ##
 
 Obligatorisk oppgåve 3.
 
@@ -30,7 +30,7 @@ Spawn point.
 
 Arbeid med hull
 
-**Plan vidare:**
+## Plan vidare: ##
 
 Obligatorisk oppgåve 3.
 
